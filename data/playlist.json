@@ -1,6 +1,6 @@
 {
  "playlist_id": "2YOQqyCK4VP8Owz1TF7sNB",
- "count": 817,
+ "count": 818,
  "tracks": [
   {
    "id": "3B9EjHN1rHhdiispaf9eRG",
@@ -6694,6 +6694,14 @@
     "Current Joys"
    ],
    "album": "A Different Age"
+  },
+  {
+   "id": "010Aw9Ndss0NOeryzNKYOu",
+   "title": "Main Theme",
+   "artists": [
+    "LouisF"
+   ],
+   "album": "Balatro (Original Game Soundtrack)"
   }
  ]
 }
